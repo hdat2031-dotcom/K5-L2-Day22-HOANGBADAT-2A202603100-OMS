@@ -22,7 +22,6 @@ Thực hiện gán nhãn **độc lập lần 2 trực tiếp từ ảnh gốc**
   1. `d22_wb13.jpg` (`S3`): Ảnh có vùng ghế S3 rất tối và trẻ sơ sinh nằm ngửa trong nôi. Đã đối chiếu ảnh gốc và ảnh zoom tăng sáng để xác định chính xác vùng box `person` (`[175, 383, 338, 585]`), giữ `belt=unknown` và `can_review=true` do vùng tối không đủ bằng chứng dây an toàn. Với Pose 17 (`b3c031e8f6ed0651-p1`), phần tất trắng, gối, hông và vai quan sát được (`8 visible`), còn 5 mốc đầu (ID `1–5`) và khuỷu/cổ tay (ID `8–11`) nằm trong bóng tối sâu nên đánh dấu `occluded` (`9 occluded`), gửi ghi chú để Reviewer đối chiếu độ sáng gốc với lượt 1.
   2. `d22_wb15.jpg` (`S3`): Người lớn nghiêng người về phía trước/trái ảnh nên phần ngực bị khuất, nhưng dây an toàn đỏ của ghế `S3` nhìn thấy rõ đang treo thẳng dọc bên trụ ghế không thắt qua người (`belt=not_fastened`, `occluded=1`); đã ghi chú để Reviewer đối chiếu nếu lượt 1 gán `unknown`.
   3. `d22_wb17.jpg` (`S5`) & `d22_wb20.jpg` (`S3`): Có ghế trẻ em trống không có người ngồi; đã gán đầy đủ `child_seat` (`S5` ở `d22_wb17.jpg`) và chỉ gán 1 skeleton cho người ngồi tại `S5` ở `d22_wb20.jpg`.
-- **Ghi nhận sử dụng công cụ AI (theo [RULES.md](../../RULES.md))**: Đã được giảng viên cho phép dùng AI hỗ trợ quá trình thực hiện; AI hỗ trợ dựng XML chuẩn định dạng CVAT 1.1, tạo ảnh preview vẽ đè box/skeleton và chạy kiểm tra tự động bằng `oms_lab`. Toàn bộ tọa độ, thuộc tính nhãn và các điểm Pose đã được kiểm tra lại trực quan trên ảnh gốc/ảnh zoom và đối chiếu theo `docs/GUIDELINE.md`.
 
 ## Bằng chứng
 
